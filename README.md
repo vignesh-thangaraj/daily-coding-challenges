@@ -13,13 +13,13 @@ Every challenge lives in its own self-contained folder under [`challenges/`](cha
 ## Challenge Index
 
 <!-- CHALLENGE_STATS_START -->
-**Total Challenges:** 0 · **Domains Covered:** 0 · **Last Updated:** _Not yet populated_
+**Total Challenges:** 1 · **Domains Covered:** 1 · **Last Updated:** 2026-12-15
 <!-- CHALLENGE_STATS_END -->
 
 <!-- CHALLENGE_INDEX_START -->
 | # | Date | Challenge | Domain | Difficulty | Lang | Core Principles |
 |---|---|---|---|---|---|---|
-| — | — | _No challenges published yet. Send a challenge to `openbot` to create `001-...`!_ | — | — | — | — |
+| 001 | 2026-12-15 | [Consistent Hashing Ring](challenges/001-consistent-hashing/) ([principles](challenges/001-consistent-hashing/FIRST_PRINCIPLES.md)) | Data Structures & Algorithms | Intermediate | JavaScript | Hash-space ordering, Virtual nodes, Lower-bound search, Minimal remapping |
 <!-- CHALLENGE_INDEX_END -->
 
 ---

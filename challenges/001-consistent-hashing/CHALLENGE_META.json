@@ -1,0 +1,31 @@
+{
+  "number": 1,
+  "slug": "consistent-hashing",
+  "folder": "001-consistent-hashing",
+  "date": "2026-12-15",
+  "title": "Consistent Hashing Ring",
+  "domain": "Data Structures & Algorithms",
+  "difficulty": "Intermediate",
+  "language": "JavaScript",
+  "summary": "Build a deterministic virtual-node hash ring that routes keys and limits remapping when storage nodes change.",
+  "corePrinciples": [
+    "Hash-space ordering",
+    "Virtual nodes",
+    "Lower-bound search",
+    "Minimal remapping"
+  ],
+  "fromScratchPrimitives": [
+    "Domain-separated, length-prefixed hash inputs",
+    "Virtual-node ring construction and mutation",
+    "Clockwise lower-bound key lookup with wraparound"
+  ],
+  "forbiddenShortcuts": [
+    "consistent-hash-ring packages",
+    "third-party hashing packages"
+  ],
+  "entryPoints": {
+    "test": "npm test",
+    "demo": "npm run demo",
+    "start": "npm start -- <key>"
+  }
+}
