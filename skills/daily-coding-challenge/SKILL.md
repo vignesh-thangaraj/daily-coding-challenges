@@ -1,11 +1,7 @@
 ---
 name: daily-coding-challenge
-description: Design and implement a real-world coding challenge from first principles in clean JavaScript (ESM), verify all automated tests pass, write a deep FIRST_PRINCIPLES.md study guide, and commit & push the new numbered folder to the daily-coding-challenges GitHub repository. Trigger whenever the user sends a coding challenge topic, pastes or forwards a coding challenge newsletter/email (such as John Crickett's Substack), specifies a custom folder name for a challenge, or asks for today's daily coding challenge.
-metadata:
-  openclaw:
-    emoji: "🧪"
-    requires:
-      bins: ["node", "git"]
+description: Design and implement a coding challenge from first principles in clean JavaScript (ESM), verify all automated tests and demo pass, write a deep FIRST_PRINCIPLES.md study guide, and push the numbered folder to daily-coding-challenges on GitHub. Use whenever the user sends a challenge topic, forwards a Coding Challenges newsletter/email, or asks for today's daily coding challenge.
+example-prompt: "Coding Challenge #150 - WebSocket Server: build your own WebSocket server from first principles and push it to daily-coding-challenges"
 ---
 
 # Daily Coding Challenge — First-Principles Builder Skill
@@ -16,12 +12,12 @@ Build an original, working, tested software engineering implementation from **fi
 
 1. Resolve the local clone directory:
    - Use `$DAILY_CHALLENGES_REPO` if set; otherwise default to `~/daily-coding-challenges`.
-   - If the repository does not exist at that path yet, report the missing path and ask the user to clone `https://github.com/vignesh-thangaraj/daily-coding-challenges` (see `docs/RASPBERRY_PI_SETUP.md`).
+   - Ensure `$HOME/.local/bin` is on `PATH` if `node` is not immediately found (`export PATH="$HOME/.local/bin:$PATH"`).
 2. `cd` into the repository and pull the latest `main` branch cleanly:
    ```bash
    git pull --ff-only
    ```
-   (If the repo is on an unborn branch or has no upstream yet, check `git status` and continue carefully.)
+   (If the repo has no upstream yet, check `git status` and continue carefully.)
 
 ## 2. Parse the User's Request & Strip Newsletter Clutter
 

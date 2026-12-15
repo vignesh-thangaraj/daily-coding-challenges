@@ -263,6 +263,12 @@ function checkPackageAndDependencies(challengeDir, meta, errors) {
   return pkg;
 }
 
+function cleanChildTestEnv() {
+  const env = { ...process.env };
+  delete env.NODE_TEST_CONTEXT;
+  return env;
+}
+
 function runJavaScriptChecks(challengeDir, { skipTests, skipDemo }, errors, notes) {
   const jsFiles = findFilesRecursive(challengeDir, (fullPath) => {
     const rel = path.relative(challengeDir, fullPath);
@@ -299,6 +305,7 @@ function runJavaScriptChecks(challengeDir, { skipTests, skipDemo }, errors, note
     const testRun = runCommand(process.execPath, ["--test", ...relTestFiles], {
       cwd: challengeDir,
       timeoutMs: 60_000,
+      env: cleanChildTestEnv(),
     });
     if (testRun.timedOut) {
       errors.push("Automated test suite timed out after 60s (check for unclosed sockets/timers)");
@@ -341,7 +348,11 @@ function runJavaScriptChecks(challengeDir, { skipTests, skipDemo }, errors, note
 
 function runCustomLanguageChecks(challengeDir, { skipTests, skipDemo }, errors, notes) {
   if (!skipTests) {
-    const testRun = runCommand("npm", ["test"], { cwd: challengeDir, timeoutMs: 90_000 });
+    const testRun = runCommand("npm", ["test"], {
+      cwd: challengeDir,
+      timeoutMs: 90_000,
+      env: cleanChildTestEnv(),
+    });
     if (testRun.timedOut) {
       errors.push("npm test timed out after 90s");
     } else if (testRun.status !== 0) {

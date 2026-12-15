@@ -53,7 +53,7 @@ npm run demo      # Run the interactive/live demonstration
 
 ## How `openbot` Works
 
-1. Send `openbot` (running on Raspberry Pi) any coding challenge prompt — a topic like `"WebSocket server"`, a forwarded newsletter email, or `"pick today's challenge"`.
+1. Send `openbot` any coding challenge prompt — a topic like `"WebSocket server"`, a forwarded newsletter email, or `"pick today's challenge"`.
 2. `openbot` follows [`skills/daily-coding-challenge/SKILL.md`](skills/daily-coding-challenge/SKILL.md) and [`AGENTS.md`](AGENTS.md):
    - Strips marketing/newsletter clutter and re-derives the engineering problem from first principles
    - Allocates the next sequential folder via `node scripts/next-challenge.mjs`
@@ -61,4 +61,4 @@ npm run demo      # Run the interactive/live demonstration
    - Validates structure, verifies zero forbidden shortcuts, runs all tests, updates this index, commits, and pushes directly to `main` via `node scripts/publish-challenge.mjs`
 3. Open GitHub (or `git pull`) to study `FIRST_PRINCIPLES.md`, inspect the code, and run the demo.
 
-See [`docs/RASPBERRY_PI_SETUP.md`](docs/RASPBERRY_PI_SETUP.md) to connect your Raspberry Pi `openbot` to this repository, and [`docs/CURRICULUM_IDEAS.md`](docs/CURRICULUM_IDEAS.md) for curated topics when asking for a fresh challenge.
+See [`docs/CURRICULUM_IDEAS.md`](docs/CURRICULUM_IDEAS.md) for curated topics when asking for a fresh challenge.
