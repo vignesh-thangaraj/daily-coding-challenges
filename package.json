@@ -1,0 +1,17 @@
+{
+  "name": "daily-coding-challenges",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily first-principles coding challenges built and published on demand by openbot",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "index": "node scripts/update-index.mjs",
+    "index:check": "node scripts/update-index.mjs --check",
+    "validate": "node scripts/validate-challenge.mjs --all",
+    "test:scripts": "node --test scripts/tests/scripts.test.mjs",
+    "test": "npm run test:scripts && npm run validate"
+  }
+}

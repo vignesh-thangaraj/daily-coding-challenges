@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ChallengeMeta",
+  "description": "Metadata stored in challenges/<NNN-slug>/CHALLENGE_META.json",
+  "type": "object",
+  "required": [
+    "number",
+    "slug",
+    "folder",
+    "date",
+    "title",
+    "domain",
+    "difficulty",
+    "language",
+    "summary",
+    "corePrinciples",
+    "fromScratchPrimitives",
+    "forbiddenShortcuts",
+    "entryPoints"
+  ],
+  "properties": {
+    "number": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Sequential challenge number (1, 2, 3, ...)"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Lowercase kebab-case slug, e.g. websocket-server"
+    },
+    "folder": {
+      "type": "string",
+      "pattern": "^\\d{3}-[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Folder name under challenges/, e.g. 001-websocket-server"
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "ISO calendar date YYYY-MM-DD when the challenge was built"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 100,
+      "description": "Clean human title, e.g. WebSocket Server (RFC 6455)"
+    },
+    "domain": {
+      "type": "string",
+      "enum": [
+        "Networking",
+        "Storage & Databases",
+        "Distributed Systems",
+        "Compilers & Parsers",
+        "OS & Runtime",
+        "Cryptography & Security",
+        "Concurrency",
+        "Developer Tooling",
+        "Data Structures & Algorithms"
+      ]
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["Foundational", "Intermediate", "Advanced"]
+    },
+    "language": {
+      "type": "string",
+      "enum": ["JavaScript", "TypeScript", "Python", "Go", "Rust", "Java"],
+      "default": "JavaScript"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 240,
+      "description": "One-sentence description of what was built from first principles"
+    },
+    "corePrinciples": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 6,
+      "items": { "type": "string", "minLength": 2 },
+      "description": "Short concept tags displayed in the root README index table"
+    },
+    "fromScratchPrimitives": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 2 },
+      "description": "Core mechanisms implemented directly without shortcuts"
+    },
+    "forbiddenShortcuts": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "High-level libraries intentionally avoided (checked against package.json dependencies)"
+    },
+    "entryPoints": {
+      "type": "object",
+      "required": ["test", "demo"],
+      "properties": {
+        "test": { "type": "string" },
+        "demo": { "type": "string" },
+        "start": { "type": "string" }
+      }
+    },
+    "inspiration": {
+      "type": "string",
+      "description": "Optional brief non-promotional note on the topic source (no tracking links or newsletter text)"
+    }
+  }
+}
