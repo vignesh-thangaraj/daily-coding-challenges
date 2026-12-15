@@ -13,13 +13,14 @@ Every challenge lives in its own self-contained folder under [`challenges/`](cha
 ## Challenge Index
 
 <!-- CHALLENGE_STATS_START -->
-**Total Challenges:** 1 · **Domains Covered:** 1 · **Last Updated:** 2026-12-15
+**Total Challenges:** 2 · **Domains Covered:** 2 · **Last Updated:** 2026-12-15
 <!-- CHALLENGE_STATS_END -->
 
 <!-- CHALLENGE_INDEX_START -->
 | # | Date | Challenge | Domain | Difficulty | Lang | Core Principles |
 |---|---|---|---|---|---|---|
 | 001 | 2026-12-15 | [Consistent Hashing Ring](challenges/001-consistent-hashing/) ([principles](challenges/001-consistent-hashing/FIRST_PRINCIPLES.md)) | Data Structures & Algorithms | Intermediate | JavaScript | Hash-space ordering, Virtual nodes, Lower-bound search, Minimal remapping |
+| 002 | 2026-12-15 | [WebSocket Server (RFC 6455)](challenges/002-websocket-server/) ([principles](challenges/002-websocket-server/FIRST_PRINCIPLES.md)) | Networking | Advanced | JavaScript | HTTP upgrade, Incremental byte parsing, Client masking, Fragmented messages, Close state machine |
 <!-- CHALLENGE_INDEX_END -->
 
 ---

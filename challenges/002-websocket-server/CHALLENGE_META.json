@@ -1,0 +1,32 @@
+{
+  "number": 2,
+  "slug": "websocket-server",
+  "folder": "002-websocket-server",
+  "date": "2026-12-15",
+  "title": "WebSocket Server (RFC 6455)",
+  "domain": "Networking",
+  "difficulty": "Advanced",
+  "language": "JavaScript",
+  "summary": "Build a raw TCP WebSocket echo server with an HTTP upgrade, masked frame parsing, fragmentation, control frames, and graceful closure.",
+  "corePrinciples": [
+    "HTTP upgrade",
+    "Incremental byte parsing",
+    "Client masking",
+    "Fragmented messages",
+    "Close state machine"
+  ],
+  "fromScratchPrimitives": [
+    "RFC 6455 request validation and SHA-1 accept digest",
+    "Length-aware incremental frame parsing and XOR unmasking",
+    "Fragment assembly, control-frame processing, and close handshake"
+  ],
+  "forbiddenShortcuts": [
+    "ws",
+    "WebSocket server packages"
+  ],
+  "entryPoints": {
+    "test": "npm test",
+    "demo": "npm run demo",
+    "start": "npm start"
+  }
+}
