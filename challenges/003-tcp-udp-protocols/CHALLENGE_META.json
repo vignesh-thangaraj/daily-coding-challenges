@@ -1,0 +1,32 @@
+{
+  "number": 3,
+  "slug": "tcp-udp-protocols",
+  "folder": "003-tcp-udp-protocols",
+  "date": "2026-12-17",
+  "title": "TCP and UDP Echo Protocols",
+  "domain": "Networking",
+  "difficulty": "Intermediate",
+  "language": "JavaScript",
+  "summary": "Build a length-framed TCP echo service and a versioned UDP datagram protocol to compare stream and message transport behavior.",
+  "corePrinciples": [
+    "Stream framing",
+    "Datagram boundaries",
+    "Length fields",
+    "Request IDs",
+    "Payload limits"
+  ],
+  "fromScratchPrimitives": [
+    "Incremental TCP message framing and decoding",
+    "Versioned UDP packet encoding and validation",
+    "TCP and UDP echo servers using Node built-ins"
+  ],
+  "forbiddenShortcuts": [
+    "TCP or UDP framework packages",
+    "third-party packet codec packages"
+  ],
+  "entryPoints": {
+    "test": "npm test",
+    "demo": "npm run demo",
+    "start": "npm start"
+  }
+}

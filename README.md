@@ -13,7 +13,7 @@ Every challenge lives in its own self-contained folder under [`challenges/`](cha
 ## Challenge Index
 
 <!-- CHALLENGE_STATS_START -->
-**Total Challenges:** 2 · **Domains Covered:** 2 · **Last Updated:** 2026-12-15
+**Total Challenges:** 3 · **Domains Covered:** 2 · **Last Updated:** 2026-12-17
 <!-- CHALLENGE_STATS_END -->
 
 <!-- CHALLENGE_INDEX_START -->
@@ -21,6 +21,7 @@ Every challenge lives in its own self-contained folder under [`challenges/`](cha
 |---|---|---|---|---|---|---|
 | 001 | 2026-12-15 | [Consistent Hashing Ring](challenges/001-consistent-hashing/) ([principles](challenges/001-consistent-hashing/FIRST_PRINCIPLES.md)) | Data Structures & Algorithms | Intermediate | JavaScript | Hash-space ordering, Virtual nodes, Lower-bound search, Minimal remapping |
 | 002 | 2026-12-15 | [WebSocket Server (RFC 6455)](challenges/002-websocket-server/) ([principles](challenges/002-websocket-server/FIRST_PRINCIPLES.md)) | Networking | Advanced | JavaScript | HTTP upgrade, Incremental byte parsing, Client masking, Fragmented messages, Close state machine |
+| 003 | 2026-12-17 | [TCP and UDP Echo Protocols](challenges/003-tcp-udp-protocols/) ([principles](challenges/003-tcp-udp-protocols/FIRST_PRINCIPLES.md)) | Networking | Intermediate | JavaScript | Stream framing, Datagram boundaries, Length fields, Request IDs, Payload limits |
 <!-- CHALLENGE_INDEX_END -->
 
 ---
